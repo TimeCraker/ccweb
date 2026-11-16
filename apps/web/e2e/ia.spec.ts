@@ -321,7 +321,7 @@ test('model display: current connection model survives a new-session default cha
   await menu.getByLabel('自定义模型 ID').fill('default-model-b')
   await menu.getByRole('button', { name: '应用', exact: true }).click()
   await expect(chip).toContainText('default-model-b')
-  await page.locator('.session-row, button').filter({ hasText: /model display session A/ }).first().click()
+  await page.locator('.session-row').filter({ hasText: /model display session A/ }).first().click()
   await page.waitForTimeout(500)
   await expect(chip).toContainText('connection-model-a')
   await expect(chip).not.toContainText('default-model-b')

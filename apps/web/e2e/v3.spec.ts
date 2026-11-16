@@ -292,7 +292,7 @@ test('long history opens at the newest message and loads earlier pages', async (
   await expect(page.getByText('【E2E】模拟完成：SEED_HISTORY', { exact: true })).toBeVisible()
 
   await page.getByRole('button', { name: '新建会话' }).click()
-  await page.locator('.session-row').filter({ hasText: '历史会话（200 条）' }).click()
+  await page.locator('.session-row').filter({ hasText: '历史会话（200 条）' }).first().click()
   await expect(page.getByRole('button', { name: '加载更早的消息' })).toBeVisible()
   await expect(page.getByText('历史回答 99', { exact: true })).toBeVisible()
   const scroller = page.locator('[data-virtuoso-scroller="true"], [data-virtuoso-scroller]').first()

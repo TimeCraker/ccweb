@@ -276,6 +276,8 @@ test('settings reads once, stays quiet and reopens without a request loop', asyn
   expect(reads).toBe(before + 1)
   await dialog.press('Escape')
   await expect(dialog).toBeHidden()
+  await page.waitForTimeout(300)
   await page.locator('.sidebar-foot-btn').click()
+  await expect(dialog).toBeVisible()
   await expect.poll(() => reads).toBe(before + 2)
 })
