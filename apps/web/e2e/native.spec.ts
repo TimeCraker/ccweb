@@ -42,7 +42,7 @@ test('advanced arguments and real stdin pipes stay inside the locked runtime', a
   await page.getByLabel('CLI 参数数组').fill('["--version"]')
   await page.getByLabel('CLI stdin').fill('中文管道测试')
   await page.getByRole('button', { name: '启动原生操作' }).click()
-  await expect(page.locator('.xterm-screen')).toContainText('2.1.314 (Claude Code)')
+  await expect(page.locator('.xterm-screen')).toContainText('2.1.322 (Claude Code)')
   await expect(page.getByRole('status').filter({ hasText: '退出码 0' })).toBeVisible()
   await page.getByRole('button', { name: '结束进程' }).click()
   await page.getByLabel('CLI 参数数组').fill('["update"]')
