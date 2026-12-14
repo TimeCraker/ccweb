@@ -149,7 +149,7 @@ S→C  { t:"sessions", list[] } | { t:"error", code, message, retry? }
 - 定位**企业级可上市**(2026-08-19 用户拍板,UX 友好度第一优先)
 - 名字 `ccweb`(短、npx 友好、避开 Claude 商标);端口 3477
 - 后端 Hono+ws;前端自建轻组件+Tailwind(Linear 系视觉),不引 shadcn 全家桶
-- UI 实现阶段调用 design-skill / ui-ux-pro-max 查细则
+- UI 根据控制台的实际操作、信息密度和已有组件独立设计，用真实界面验证。个人样式库只在用户明确要求时查阅。
 - 单机体验做到极致;多用户/云端明确不做
 
 ## 2026-10-30 当前 Stage 计划
